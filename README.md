@@ -52,12 +52,12 @@ Proyek praktikum mata kuliah **Praktek Pemrograman WEB II** — Politeknik Bisni
 ## Akun Demo
 
 | Username | Password   | Role    |
-|----------|------------|---------|
+| -------- | ---------- | ------- |
 | admin    | admin123   | admin   |
 | petugas  | petugas123 | petugas |
 
 ## Identitas
 
-- Nama: Riansyah Damanik
-- NIM: 25110120
+- Nama: nursyahbani trianjana
+- NIM: 25110121
 - Kelas: TK Grup D
